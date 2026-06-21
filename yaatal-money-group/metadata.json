@@ -1,0 +1,6 @@
+{
+  "name": "Yaatal Money Group",
+  "description": "Application de Mobile Money africaine premium, simulant l'onboarding et le tableau de bord financier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-bg-primary: #000000;
+  --color-bg-secondary: #0D0D0D;
+  --color-bg-tertiary: #161616;
+  --color-accent-main: #FFFFFF;
+  --color-accent-second: #CCCCCC;
+  --color-text-main: #FFFFFF;
+  --color-text-second: #A0A0A0;
+  --color-text-third: #5A5A5A;
+  --color-border-custom: #1E1E1E;
+}
+
+/* Base custom styles to hide scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Custom fade-in and transitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.30s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+/* Subtle glow for cards active */
+.active-glow {
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.04);
+}
+
+.carousel-glow {
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.05);
+}
+
+.text-xs-caps {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+}
+
+/* Disable blue highlight tap on mobile devices */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
